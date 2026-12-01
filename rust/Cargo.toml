@@ -1,0 +1,26 @@
+[package]
+name = "pixelvoice-android-ffi"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-or-later"
+description = "Android JNI bridge for PixelVoice floating dictation AccessibilityService"
+
+[lib]
+name = "pixelvoice_android"
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+rustls-tls = ["pixelvoice-core/rustls-tls"]
+
+[dependencies]
+pixelvoice-core = { git = "https://github.com/one-mb-rai/pixelvoice-core.git", branch = "main" }
+jni = "0.21"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+log = "0.4"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true

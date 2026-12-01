@@ -1,0 +1,10 @@
+rust/target/
+rust/Cargo.lock
+.gradle/
+build/
+app/build/
+app/src/main/jniLibs/
+local.properties
+*.apk
+*.so
+.DS_Store

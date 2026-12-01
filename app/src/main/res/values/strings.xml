@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PixelVoice</string>
+    <string name="accessibility_service_label">PixelVoice Floating Dictation</string>
+    <string name="accessibility_service_description">Detects focused text inputs across apps to display a standalone floating voice dictation icon without switching keyboards.</string>
+</resources>
